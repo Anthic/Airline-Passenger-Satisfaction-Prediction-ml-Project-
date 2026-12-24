@@ -6,10 +6,6 @@ Executes Steps 0 through 17 in strict sequential order.
 import os
 import sys
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
 
 # Safely reconfigure stdout and stderr for UTF-8 on Windows
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
